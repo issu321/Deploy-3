@@ -1,0 +1,314 @@
+2026-07-15 17:09:02 [INFO] __main__: [APP] Programming Visualization Platform starting...
+2026-07-15 17:09:02 [WARNING] __main__: SECRET_KEY environment variable not set. Using a temporary development key. Set SECRET_KEY in production!
+2026-07-15 17:09:02 [INFO] __main__: [APP] JSON store initialized.
+2026-07-15 17:09:02 [INFO] __main__: [APP] Database initialized.
+2026-07-15 17:09:02 [INFO] __main__: [APP] Starting server on 0.0.0.0:5000 (debug=False)
+2026-07-15 17:09:06 [INFO] __main__: 10.48.40.213 GET / - 200
+2026-07-15 17:09:06 [INFO] __main__: 10.48.40.213 GET /static/js/main.js - 200
+2026-07-15 17:09:06 [INFO] __main__: 10.48.40.213 GET /static/css/style.css - 200
+2026-07-15 17:09:09 [ERROR] __main__: [404] The requested page was not found.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-07-15 17:09:09 [ERROR] __main__: Unhandled exception: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 765, in handle_user_exception
+    return self.handle_http_exception(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 740, in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 529, in handle_not_found
+    return _render_error(404, "The requested page was not found.", error)
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 440, in _render_error
+    return render_template("error.html", code=code, description=description), code
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: error.html
+2026-07-15 17:09:09 [ERROR] __main__: [500] An internal server error occurred. Please try again later.
+werkzeug.exceptions.InternalServerError: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-07-15 17:09:15 [INFO] __main__: Received SIGINT. Shutting down gracefully...
+2026-07-15 17:19:42 [INFO] __main__: [APP] Programming Visualization Platform starting...
+2026-07-15 17:19:42 [WARNING] __main__: SECRET_KEY environment variable not set. Using a temporary development key. Set SECRET_KEY in production!
+2026-07-15 17:19:42 [INFO] __main__: [APP] JSON store initialized.
+2026-07-15 17:19:42 [INFO] __main__: [APP] Database initialized.
+2026-07-15 17:19:42 [INFO] __main__: [APP] Starting server on 0.0.0.0:5007 (debug=False)
+2026-07-15 17:19:47 [INFO] __main__: 10.48.40.213 GET / - 200
+2026-07-15 17:19:47 [INFO] __main__: 10.48.40.213 GET /static/css/style.css - 200
+2026-07-15 17:19:47 [INFO] __main__: 10.48.40.213 GET /static/js/main.js - 200
+2026-07-15 17:19:49 [ERROR] __main__: [404] The requested page was not found.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-07-15 17:19:49 [ERROR] __main__: Unhandled exception: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 765, in handle_user_exception
+    return self.handle_http_exception(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 740, in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 529, in handle_not_found
+    return _render_error(404, "The requested page was not found.", error)
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 440, in _render_error
+    return render_template("error.html", code=code, description=description), code
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: error.html
+2026-07-15 17:19:49 [ERROR] __main__: [500] An internal server error occurred. Please try again later.
+werkzeug.exceptions.InternalServerError: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-07-15 17:19:56 [INFO] __main__: Received SIGINT. Shutting down gracefully...
+2026-07-15 17:28:51 [INFO] __main__: [APP] Programming Visualization Platform starting...
+2026-07-15 17:28:51 [WARNING] __main__: SECRET_KEY environment variable not set. Using a temporary development key. Set SECRET_KEY in production!
+2026-07-15 17:28:51 [INFO] __main__: [APP] JSON store initialized.
+2026-07-15 17:28:51 [INFO] __main__: [APP] Database initialized.
+2026-07-15 17:28:51 [INFO] __main__: [APP] Starting server on 0.0.0.0:5007 (debug=False)
+2026-07-15 17:28:58 [INFO] __main__: 10.48.40.213 GET / - 200
+2026-07-15 17:28:58 [INFO] __main__: 10.48.40.213 GET /static/css/style.css - 304
+2026-07-15 17:28:58 [INFO] __main__: 10.48.40.213 GET /static/js/main.js - 304
+2026-07-15 17:28:59 [ERROR] __main__: [404] The requested page was not found.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-07-15 17:28:59 [ERROR] __main__: Unhandled exception: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 765, in handle_user_exception
+    return self.handle_http_exception(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 740, in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 529, in handle_not_found
+    return _render_error(404, "The requested page was not found.", error)
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 440, in _render_error
+    return render_template("error.html", code=code, description=description), code
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: error.html
+2026-07-15 17:28:59 [ERROR] __main__: [500] An internal server error occurred. Please try again later.
+werkzeug.exceptions.InternalServerError: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-07-15 17:43:40 [INFO] __main__: [APP] Programming Visualization Platform starting...
+2026-07-15 17:43:40 [WARNING] __main__: SECRET_KEY environment variable not set. Using a temporary development key. Set SECRET_KEY in production!
+2026-07-15 17:43:40 [INFO] __main__: [APP] JSON store initialized.
+2026-07-15 17:43:40 [INFO] __main__: [APP] Database initialized.
+2026-07-15 17:43:40 [INFO] __main__: [APP] Starting server on 0.0.0.0:5007 (debug=False)
+2026-07-15 17:43:47 [INFO] __main__: 10.48.40.213 GET / - 200
+2026-07-15 17:43:47 [INFO] __main__: 10.48.40.213 GET /static/css/style.css - 304
+2026-07-15 17:43:47 [INFO] __main__: 10.48.40.213 GET /static/js/main.js - 304
+2026-07-15 17:43:48 [ERROR] __main__: [404] The requested page was not found.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-07-15 17:43:48 [ERROR] __main__: Unhandled exception: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 854, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 463, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 765, in handle_user_exception
+    return self.handle_http_exception(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/app.py", line 740, in handle_http_exception
+    return self.ensure_sync(handler)(e)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 529, in handle_not_found
+    return _render_error(404, "The requested page was not found.", error)
+  File "/home/ussuroyal/Documents/PROGRAMMING/Python/Debian-Package-Linux/Programming-Visualization/Programming-Visualization/app.py", line 440, in _render_error
+    return render_template("error.html", code=code, description=description), code
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ussuroyal/Documents/PROGRAMMING/venv/lib/python3.13/site-packages/flask/templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: error.html
+2026-07-15 17:43:48 [ERROR] __main__: [500] An internal server error occurred. Please try again later.
+werkzeug.exceptions.InternalServerError: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
